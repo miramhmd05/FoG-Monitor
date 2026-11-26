@@ -1,0 +1,41 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+# Firebase Cloud Functions
+functions/node_modules/
+functions/.env
+functions/.env.*
+functions/.secret.local
+
+# Environment variables and private credentials
+.env
+.env.*
+*.pem
+*.key
+service-account*.json
+
+# Firebase generated files
+.firebase/
+firebase-debug.log
+
+# Android signing credentials
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+*.p12
+*.pfx
+
+# Firebase private credentials
+firebase-adminsdk*.json
+serviceAccountKey.json
+functions/.runtimeconfig.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*.log

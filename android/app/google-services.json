@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "896660622390",
+    "project_id": "fog-monitor-933f8",
+    "storage_bucket": "fog-monitor-933f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896660622390:android:c13b1651220adee27b9c97",
+        "android_client_info": {
+          "package_name": "com.example.fog_monitor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896660622390-2er81065s0qgh6cuns0616qlit1pdd8e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fog_monitor",
+            "certificate_hash": "5b16e863de259de04b39b6fd9d52c92303157014"
+          }
+        },
+        {
+          "client_id": "896660622390-vgn8kra2onn06tnlskvdvj6uqnqfml9n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc4SxfYeHcn1XZAUqPWNFnr4WoD52Ltxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896660622390-vgn8kra2onn06tnlskvdvj6uqnqfml9n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
